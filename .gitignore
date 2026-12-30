@@ -12,3 +12,7 @@ frontend/.next/
 frontend/node_modules/
 tools/
 claudevs/
+
+# Any env file except the examples (e.g. .env.save, editor backups)
+.env*
+!.env.example
